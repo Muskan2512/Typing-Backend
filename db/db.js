@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
 function connectDB() {
-  console.log("Connecting to:", process.env.MONGO_URL);
+  // console.log("Connecting to:", process.env.MONGO_URL);
 
   mongoose.connect(process.env.MONGO_URL)
     .then(() => {
