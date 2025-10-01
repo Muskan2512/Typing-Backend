@@ -21,7 +21,7 @@ module.exports.registerUser = async (req, res, next) => {
 
 
     if (webmail.toLowerCase() === email.toLowerCase()) {
-      return { valid: false, message: "Webmail and email must be different" };
+      return res.status(400).json({ valid: false, message: "Webmail and email must be different" });
     }
 
     //  if webmail already exists
